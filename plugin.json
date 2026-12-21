@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "bcd",
+  "displayName": "BCD",
+  "description": "Bridge your own Mac, Windows, and Linux computers, paired iPhones, logged-in browsers, and undoable Office/PDF files across every AI.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List my online computers and check their enabled permissions",
+    "Read the latest Excel workbook in Downloads and export a one-page PDF summary",
+    "Check my paired physical iPhone and running local dev processes on my Mac"
+  ],
+  "author": {
+    "name": "BCD",
+    "url": "https://usebcd.com"
+  },
+  "homepage": "https://usebcd.com/apps/antigravity",
+  "repository": "https://github.com/mikey92/bcd-antigravity-plugin",
+  "license": "ISC",
+  "keywords": [
+    "remote-computer",
+    "mac",
+    "windows",
+    "linux",
+    "iphone",
+    "excel",
+    "word",
+    "pdf",
+    "browser-automation",
+    "cross-device"
+  ]
+}
